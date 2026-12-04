@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07060b">
+<title>Night Drive · lab: new rendering approach</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:#07060b; color:#f4f1ff; font-family:Inter, -apple-system, system-ui, sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:calc(18px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+  .k { font:800 11px Inter; letter-spacing:.36em; opacity:.55; }
+  h1 { margin:8px 0 6px; font:800 clamp(24px, 5vw, 40px)/1.05 Inter; letter-spacing:-.03em; }
+  p { font:400 15px/1.55 Inter; opacity:.8; max-width:760px; }
+  video { width:100%; display:block; background:#000; border-radius:14px; margin:14px 0 6px; }
+  h2 { margin:34px 0 0; font:800 18px Inter; }
+  ul { padding-left:18px; opacity:.8; font:400 14.5px/1.6 Inter; max-width:760px; }
+  a { color:#ff6a3d; }
+</style>
+</head>
+<body>
+<main>
+  <div class="k">NIGHT DRIVE · LAB</div>
+  <h1>Ninety-Nine Miles, 0:52–1:14: the new approach</h1>
+  <p>This clip covers the chorus, the build, and the drop landing in a tunnel. It's rendered from code with no AI video generation. The 3D world uses real scanned assets. The people are real photographs composited like old-Hollywood rear projection. Every frame was storyboarded as a still and scored by an art-judge agent against reference frames from <i>Drive</i> (2011) before anything was animated.</p>
+  <video data-src="new/index.m3u8" controls playsinline preload="metadata" poster="poster.jpg"></video>
+  <h2>Before vs after, same 22 seconds</h2>
+  <video data-src="before_after/index.m3u8" controls playsinline preload="metadata" poster="poster_ba.jpg"></video>
+  <h2>What changed</h2>
+  <ul>
+    <li><b>No 3D people.</b> She's played by real CC0 photos, cut out with on-device segmentation. They're graded to night and relit every frame: sodium lamp sweeps timed to the actual 3D lamp positions, oncoming headlight flashes, and cyan dash glow. The 3D highway is keyed into the windshield.</li>
+    <li><b>Real assets.</b> Poly Haven scanned asphalt, concrete, barriers and power poles, plus an HDRI for the light.</li>
+    <li><b>Stills first, then a judge.</b> We went through 6 storyboard rounds. The judge's score went 4 → 5.5 across its two scoring passes, and later rounds fixed the rest of its notes: star filters became anamorphic streaks, the grade became teal/orange, the car's cabin was closed, and the edit was re-cut.</li>
+    <li><b>Cut to the music.</b> Every cut lands on the bar grid, and shots get shorter, closer and lower through the build. The drop turns sodium orange into cold fluorescent teal as the car enters the tunnel. The cameras kick on every beat, and the tunnel lights pass twice per beat.</li>
+  </ul>
+  <p><a href="../#ninety-nine-miles">← back to Night Drive III</a></p>
+</main>
+<script src="../hls.min.js"></script>
+<script>
+for (const v of document.querySelectorAll('video[data-src]')) {
+  const src = v.dataset.src;
+  if (v.canPlayType('application/vnd.apple.mpegurl')) v.src = src;
+  else if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(src); h.attachMedia(v); }
+  else v.src = src;
+}
+</script>
+</body>
+</html>

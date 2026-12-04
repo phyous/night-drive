@@ -1,0 +1,1145 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]\n{rain on a windshield, atmospheric pads, liquid piano}\nNinety-nine miles",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "drum and bass",
+     "dancefloor anthem",
+     "174 bpm",
+     "E minor",
+     "soaring clear female vocal",
+     "heavy reese bass",
+     "euphoric synths",
+     "energetic",
+     "clean punchy mix",
+     "uncluttered arrangement",
+     "professional mastering",
+     "great production quality"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 1]\nLeft a note on the fridge with the magnet from Rome\nSaid I love you, don't wait up, then I drove away from home\nEvery street I ever knew is shrinking in the glass\nEvery song on the radio is playing way too fast",
+    "duration_ms": 24000,
+    "positive_styles": [
+     "liquid drum and bass verse",
+     "rolling breakbeat",
+     "female vocal",
+     "warm sub"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Pre-Chorus]\nWipers keeping time with my heart\nNobody here knows where I start\n{riser, drums drop out}",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "build up",
+     "riser",
+     "tension"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nNinety-nine miles\nAnd I'm not slowing down\nNinety-nine miles\nFrom a small, small town",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "anthemic chorus",
+     "soaring belted vocal",
+     "big chords"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{heavy rolling reese bass, fast breakbeat drums, vocal chop 'ninety-nine'}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "heavy drum and bass drop",
+     "rolling reese bass",
+     "fast punchy breakbeats",
+     "vocal chops",
+     "euphoric synth stabs",
+     "high energy"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 2]\nGas station coffee at a quarter past three\nCashier with a nose ring says, you look like you're free\nSky's going violet at the edge of the state\nFirst time in my life I'm not scared to be late",
+    "duration_ms": 22000,
+    "positive_styles": [
+     "rolling drum and bass verse",
+     "female vocal",
+     "sub bass"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Bridge]\nAnd if I break down\nAt least I broke out\n{halftime, then build}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "emotional bridge",
+     "halftime drums",
+     "build up"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nNinety-nine miles\nAnd I'm not slowing down\nNinety-nine miles\nFrom a small, small town",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "final chorus",
+     "belted vocals",
+     "huge"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{final drop, heaviest reese bass, breakbeats, vocal chops}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "heavy drum and bass drop",
+     "reese bass",
+     "breakbeats",
+     "climax"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]\nCity coming up in the morning light\nZero miles to go\n{pads and breaks fade}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "outro",
+     "atmospheric",
+     "fade"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{rain",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "on",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "a",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "windshield,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "atmospheric",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "pads,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "liquid",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "piano}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Ninety-nine",
+   "start_ms": 9660,
+   "end_ms": 10280
+  },
+  {
+   "word": "miles",
+   "start_ms": 10360,
+   "end_ms": 11000
+  },
+  {
+   "word": "Left",
+   "start_ms": 21680,
+   "end_ms": 21900
+  },
+  {
+   "word": "a",
+   "start_ms": 21940,
+   "end_ms": 22000
+  },
+  {
+   "word": "note",
+   "start_ms": 22080,
+   "end_ms": 22440
+  },
+  {
+   "word": "on",
+   "start_ms": 22480,
+   "end_ms": 22580
+  },
+  {
+   "word": "the",
+   "start_ms": 22600,
+   "end_ms": 22700
+  },
+  {
+   "word": "fridge",
+   "start_ms": 22780,
+   "end_ms": 23040
+  },
+  {
+   "word": "with",
+   "start_ms": 23120,
+   "end_ms": 23260
+  },
+  {
+   "word": "the",
+   "start_ms": 23280,
+   "end_ms": 23360
+  },
+  {
+   "word": "magnet",
+   "start_ms": 23440,
+   "end_ms": 23740
+  },
+  {
+   "word": "from",
+   "start_ms": 23780,
+   "end_ms": 24000
+  },
+  {
+   "word": "Rome",
+   "start_ms": 24160,
+   "end_ms": 24400
+  },
+  {
+   "word": "Said",
+   "start_ms": 24460,
+   "end_ms": 24660
+  },
+  {
+   "word": "I",
+   "start_ms": 24740,
+   "end_ms": 24780
+  },
+  {
+   "word": "love",
+   "start_ms": 24840,
+   "end_ms": 25020
+  },
+  {
+   "word": "you,",
+   "start_ms": 25060,
+   "end_ms": 25120
+  },
+  {
+   "word": "don't",
+   "start_ms": 25200,
+   "end_ms": 25340
+  },
+  {
+   "word": "wait",
+   "start_ms": 25380,
+   "end_ms": 25540
+  },
+  {
+   "word": "up,",
+   "start_ms": 25600,
+   "end_ms": 25660
+  },
+  {
+   "word": "then",
+   "start_ms": 25900,
+   "end_ms": 26040
+  },
+  {
+   "word": "I",
+   "start_ms": 26120,
+   "end_ms": 26180
+  },
+  {
+   "word": "drove",
+   "start_ms": 26200,
+   "end_ms": 26400
+  },
+  {
+   "word": "away",
+   "start_ms": 26480,
+   "end_ms": 26700
+  },
+  {
+   "word": "from",
+   "start_ms": 26720,
+   "end_ms": 26880
+  },
+  {
+   "word": "home",
+   "start_ms": 26940,
+   "end_ms": 27180
+  },
+  {
+   "word": "Every",
+   "start_ms": 27300,
+   "end_ms": 27500
+  },
+  {
+   "word": "street",
+   "start_ms": 27560,
+   "end_ms": 27780
+  },
+  {
+   "word": "I",
+   "start_ms": 27860,
+   "end_ms": 27900
+  },
+  {
+   "word": "ever",
+   "start_ms": 28020,
+   "end_ms": 28220
+  },
+  {
+   "word": "knew",
+   "start_ms": 28260,
+   "end_ms": 28420
+  },
+  {
+   "word": "is",
+   "start_ms": 28800,
+   "end_ms": 28880
+  },
+  {
+   "word": "shrinking",
+   "start_ms": 28920,
+   "end_ms": 29280
+  },
+  {
+   "word": "in",
+   "start_ms": 29340,
+   "end_ms": 29460
+  },
+  {
+   "word": "the",
+   "start_ms": 29500,
+   "end_ms": 29580
+  },
+  {
+   "word": "glass",
+   "start_ms": 29640,
+   "end_ms": 29980
+  },
+  {
+   "word": "Every",
+   "start_ms": 30080,
+   "end_ms": 30280
+  },
+  {
+   "word": "song",
+   "start_ms": 30360,
+   "end_ms": 30680
+  },
+  {
+   "word": "on",
+   "start_ms": 30740,
+   "end_ms": 30860
+  },
+  {
+   "word": "the",
+   "start_ms": 30900,
+   "end_ms": 30960
+  },
+  {
+   "word": "radio",
+   "start_ms": 31060,
+   "end_ms": 31520
+  },
+  {
+   "word": "is",
+   "start_ms": 31580,
+   "end_ms": 31700
+  },
+  {
+   "word": "playing",
+   "start_ms": 31740,
+   "end_ms": 32020
+  },
+  {
+   "word": "way",
+   "start_ms": 32080,
+   "end_ms": 32180
+  },
+  {
+   "word": "too",
+   "start_ms": 32240,
+   "end_ms": 32380
+  },
+  {
+   "word": "fast",
+   "start_ms": 32420,
+   "end_ms": 32720
+  },
+  {
+   "word": "Wipers",
+   "start_ms": 38600,
+   "end_ms": 39280
+  },
+  {
+   "word": "keeping",
+   "start_ms": 39340,
+   "end_ms": 39800
+  },
+  {
+   "word": "time",
+   "start_ms": 39860,
+   "end_ms": 40160
+  },
+  {
+   "word": "with",
+   "start_ms": 40180,
+   "end_ms": 40320
+  },
+  {
+   "word": "my",
+   "start_ms": 40380,
+   "end_ms": 40640
+  },
+  {
+   "word": "heart",
+   "start_ms": 40720,
+   "end_ms": 41020
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 41360,
+   "end_ms": 42020
+  },
+  {
+   "word": "here",
+   "start_ms": 42120,
+   "end_ms": 42360
+  },
+  {
+   "word": "knows",
+   "start_ms": 42400,
+   "end_ms": 42740
+  },
+  {
+   "word": "where",
+   "start_ms": 42800,
+   "end_ms": 43080
+  },
+  {
+   "word": "I",
+   "start_ms": 43240,
+   "end_ms": 43340
+  },
+  {
+   "word": "start",
+   "start_ms": 43420,
+   "end_ms": 43840
+  },
+  {
+   "word": "{riser,",
+   "start_ms": 43840,
+   "end_ms": 43840
+  },
+  {
+   "word": "drums",
+   "start_ms": 43840,
+   "end_ms": 43840
+  },
+  {
+   "word": "drop",
+   "start_ms": 43840,
+   "end_ms": 43840
+  },
+  {
+   "word": "out}",
+   "start_ms": 43840,
+   "end_ms": 43840
+  },
+  {
+   "word": "Ninety-nine",
+   "start_ms": 51040,
+   "end_ms": 51660
+  },
+  {
+   "word": "miles",
+   "start_ms": 51740,
+   "end_ms": 52440
+  },
+  {
+   "word": "And",
+   "start_ms": 53620,
+   "end_ms": 53760
+  },
+  {
+   "word": "I'm",
+   "start_ms": 53940,
+   "end_ms": 54100
+  },
+  {
+   "word": "not",
+   "start_ms": 54160,
+   "end_ms": 54380
+  },
+  {
+   "word": "slowing",
+   "start_ms": 54440,
+   "end_ms": 55120
+  },
+  {
+   "word": "down",
+   "start_ms": 55200,
+   "end_ms": 55860
+  },
+  {
+   "word": "Ninety-nine",
+   "start_ms": 56540,
+   "end_ms": 57200
+  },
+  {
+   "word": "miles",
+   "start_ms": 57260,
+   "end_ms": 57960
+  },
+  {
+   "word": "From",
+   "start_ms": 58940,
+   "end_ms": 59120
+  },
+  {
+   "word": "a",
+   "start_ms": 59140,
+   "end_ms": 59220
+  },
+  {
+   "word": "small,",
+   "start_ms": 59240,
+   "end_ms": 59520
+  },
+  {
+   "word": "small",
+   "start_ms": 59600,
+   "end_ms": 59920
+  },
+  {
+   "word": "town",
+   "start_ms": 60000,
+   "end_ms": 60580
+  },
+  {
+   "word": "{heavy",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "rolling",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "reese",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "bass,",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "fast",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "breakbeat",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "drums,",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "vocal",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "chop",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "'ninety-nine'}",
+   "start_ms": 60580,
+   "end_ms": 60580
+  },
+  {
+   "word": "Gas",
+   "start_ms": 104820,
+   "end_ms": 105120
+  },
+  {
+   "word": "station",
+   "start_ms": 105140,
+   "end_ms": 105460
+  },
+  {
+   "word": "coffee",
+   "start_ms": 105540,
+   "end_ms": 105880
+  },
+  {
+   "word": "at",
+   "start_ms": 105940,
+   "end_ms": 106040
+  },
+  {
+   "word": "a",
+   "start_ms": 106100,
+   "end_ms": 106140
+  },
+  {
+   "word": "quarter",
+   "start_ms": 106200,
+   "end_ms": 106460
+  },
+  {
+   "word": "past",
+   "start_ms": 106580,
+   "end_ms": 106840
+  },
+  {
+   "word": "three",
+   "start_ms": 106900,
+   "end_ms": 107200
+  },
+  {
+   "word": "Cashier",
+   "start_ms": 107560,
+   "end_ms": 107900
+  },
+  {
+   "word": "with",
+   "start_ms": 107960,
+   "end_ms": 108080
+  },
+  {
+   "word": "a",
+   "start_ms": 108140,
+   "end_ms": 108200
+  },
+  {
+   "word": "nose",
+   "start_ms": 108260,
+   "end_ms": 108440
+  },
+  {
+   "word": "ring",
+   "start_ms": 108480,
+   "end_ms": 108600
+  },
+  {
+   "word": "says,",
+   "start_ms": 108640,
+   "end_ms": 108780
+  },
+  {
+   "word": "you",
+   "start_ms": 108860,
+   "end_ms": 108920
+  },
+  {
+   "word": "look",
+   "start_ms": 108980,
+   "end_ms": 109120
+  },
+  {
+   "word": "like",
+   "start_ms": 109160,
+   "end_ms": 109320
+  },
+  {
+   "word": "you're",
+   "start_ms": 109380,
+   "end_ms": 109540
+  },
+  {
+   "word": "free",
+   "start_ms": 109640,
+   "end_ms": 109940
+  },
+  {
+   "word": "Sky's",
+   "start_ms": 110280,
+   "end_ms": 110660
+  },
+  {
+   "word": "going",
+   "start_ms": 110720,
+   "end_ms": 110980
+  },
+  {
+   "word": "violet",
+   "start_ms": 111040,
+   "end_ms": 111400
+  },
+  {
+   "word": "at",
+   "start_ms": 111440,
+   "end_ms": 111540
+  },
+  {
+   "word": "the",
+   "start_ms": 111600,
+   "end_ms": 111700
+  },
+  {
+   "word": "edge",
+   "start_ms": 111780,
+   "end_ms": 111940
+  },
+  {
+   "word": "of",
+   "start_ms": 111980,
+   "end_ms": 112060
+  },
+  {
+   "word": "the",
+   "start_ms": 112120,
+   "end_ms": 112200
+  },
+  {
+   "word": "state",
+   "start_ms": 112400,
+   "end_ms": 112680
+  },
+  {
+   "word": "First",
+   "start_ms": 112780,
+   "end_ms": 113040
+  },
+  {
+   "word": "time",
+   "start_ms": 113140,
+   "end_ms": 113440
+  },
+  {
+   "word": "in",
+   "start_ms": 113480,
+   "end_ms": 113580
+  },
+  {
+   "word": "my",
+   "start_ms": 113620,
+   "end_ms": 113760
+  },
+  {
+   "word": "life",
+   "start_ms": 113820,
+   "end_ms": 114120
+  },
+  {
+   "word": "I'm",
+   "start_ms": 114200,
+   "end_ms": 114280
+  },
+  {
+   "word": "not",
+   "start_ms": 114300,
+   "end_ms": 114400
+  },
+  {
+   "word": "scared",
+   "start_ms": 114460,
+   "end_ms": 114640
+  },
+  {
+   "word": "to",
+   "start_ms": 114680,
+   "end_ms": 114800
+  },
+  {
+   "word": "be",
+   "start_ms": 114860,
+   "end_ms": 114980
+  },
+  {
+   "word": "late",
+   "start_ms": 115160,
+   "end_ms": 115500
+  },
+  {
+   "word": "And",
+   "start_ms": 116560,
+   "end_ms": 116920
+  },
+  {
+   "word": "if",
+   "start_ms": 117020,
+   "end_ms": 117260
+  },
+  {
+   "word": "I",
+   "start_ms": 117400,
+   "end_ms": 117520
+  },
+  {
+   "word": "break",
+   "start_ms": 117640,
+   "end_ms": 118240
+  },
+  {
+   "word": "down",
+   "start_ms": 118340,
+   "end_ms": 119260
+  },
+  {
+   "word": "At",
+   "start_ms": 122120,
+   "end_ms": 122320
+  },
+  {
+   "word": "least",
+   "start_ms": 122400,
+   "end_ms": 122780
+  },
+  {
+   "word": "I",
+   "start_ms": 122900,
+   "end_ms": 123040
+  },
+  {
+   "word": "broke",
+   "start_ms": 123120,
+   "end_ms": 123820
+  },
+  {
+   "word": "out",
+   "start_ms": 123900,
+   "end_ms": 124780
+  },
+  {
+   "word": "{halftime,",
+   "start_ms": 124780,
+   "end_ms": 124780
+  },
+  {
+   "word": "then",
+   "start_ms": 124780,
+   "end_ms": 124780
+  },
+  {
+   "word": "build}",
+   "start_ms": 124780,
+   "end_ms": 124780
+  },
+  {
+   "word": "Ninety-nine",
+   "start_ms": 133120,
+   "end_ms": 134380
+  },
+  {
+   "word": "miles",
+   "start_ms": 134500,
+   "end_ms": 136180
+  },
+  {
+   "word": "And",
+   "start_ms": 136400,
+   "end_ms": 136540
+  },
+  {
+   "word": "I'm",
+   "start_ms": 136680,
+   "end_ms": 136860
+  },
+  {
+   "word": "not",
+   "start_ms": 136920,
+   "end_ms": 137140
+  },
+  {
+   "word": "slowing",
+   "start_ms": 137220,
+   "end_ms": 137880
+  },
+  {
+   "word": "down",
+   "start_ms": 137980,
+   "end_ms": 138260
+  },
+  {
+   "word": "Ninety-nine",
+   "start_ms": 138640,
+   "end_ms": 139880
+  },
+  {
+   "word": "miles",
+   "start_ms": 140000,
+   "end_ms": 141940
+  },
+  {
+   "word": "From",
+   "start_ms": 142400,
+   "end_ms": 142580
+  },
+  {
+   "word": "a",
+   "start_ms": 142640,
+   "end_ms": 142700
+  },
+  {
+   "word": "small,",
+   "start_ms": 142740,
+   "end_ms": 143000
+  },
+  {
+   "word": "small",
+   "start_ms": 143080,
+   "end_ms": 143380
+  },
+  {
+   "word": "town",
+   "start_ms": 143500,
+   "end_ms": 144020
+  },
+  {
+   "word": "{final",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "drop,",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "heaviest",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "reese",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "bass,",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "breakbeats,",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "vocal",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "chops}",
+   "start_ms": 144020,
+   "end_ms": 144020
+  },
+  {
+   "word": "City",
+   "start_ms": 174480,
+   "end_ms": 174760
+  },
+  {
+   "word": "coming",
+   "start_ms": 174860,
+   "end_ms": 175200
+  },
+  {
+   "word": "up",
+   "start_ms": 175320,
+   "end_ms": 175540
+  },
+  {
+   "word": "in",
+   "start_ms": 175620,
+   "end_ms": 175680
+  },
+  {
+   "word": "the",
+   "start_ms": 175720,
+   "end_ms": 175820
+  },
+  {
+   "word": "morning",
+   "start_ms": 175880,
+   "end_ms": 176400
+  },
+  {
+   "word": "light",
+   "start_ms": 176540,
+   "end_ms": 177540
+  },
+  {
+   "word": "Zero",
+   "start_ms": 178400,
+   "end_ms": 179500
+  },
+  {
+   "word": "miles",
+   "start_ms": 182420,
+   "end_ms": 185040
+  },
+  {
+   "word": "to",
+   "start_ms": 185060,
+   "end_ms": 187880
+  },
+  {
+   "word": "go",
+   "start_ms": 187920,
+   "end_ms": 187940
+  },
+  {
+   "word": "{pads",
+   "start_ms": 187940,
+   "end_ms": 187940
+  },
+  {
+   "word": "and",
+   "start_ms": 187940,
+   "end_ms": 187940
+  },
+  {
+   "word": "breaks",
+   "start_ms": 187940,
+   "end_ms": 187940
+  },
+  {
+   "word": "fade}",
+   "start_ms": 187940,
+   "end_ms": 187940
+  }
+ ],
+ "waveform_visual": null
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050308">
+<title>Night Drive III</title>
+<meta name="description" content="Five songs, five real-time music videos.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/jsm/" } }</script>
+<style>
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; height:100%; background:#050308; color:#fff; overflow:hidden; font-family:Inter, -apple-system, system-ui, sans-serif; }
+  canvas { position:fixed; inset:0; width:100vw; height:100vh; display:block; }
+  .ui { transition:opacity .6s; }
+  body.idle .ui { opacity:0; pointer-events:none; }
+  body.idle { cursor:none; }
+
+  .top { position:fixed; top:0; left:0; right:0; display:flex; justify-content:space-between; align-items:center; z-index:5;
+         padding:calc(16px + env(safe-area-inset-top)) 20px 16px; background:linear-gradient(#000b, #0000); }
+  .brand { font:800 12px Inter; letter-spacing:.42em; }
+  .brand i { font-style:normal; opacity:.45; }
+  .icons { display:flex; gap:8px; }
+  .ib { border:0; background:#ffffff14; color:#fff; height:34px; min-width:34px; padding:0 13px; border-radius:17px;
+        font:600 12px Inter; letter-spacing:.06em; cursor:pointer; backdrop-filter:blur(10px); }
+  .ib:hover { background:#ffffff2e; } .ib.off { opacity:.4; }
+
+  /* ---------- lyrics: subtitles, the visuals lead ---------- */
+  #lyrics { position:fixed; left:0; right:0; bottom:calc(92px + env(safe-area-inset-bottom)); z-index:2; pointer-events:none; text-align:center; padding:0 10vw; }
+  body.idle #lyrics { bottom:calc(40px + env(safe-area-inset-bottom)); }
+  #lyrics { transition:bottom .6s; }
+  .line { display:block; font:600 clamp(15px, 2vw, 26px)/1.25 Inter; letter-spacing:-.005em; text-shadow:0 1px 3px #000c, 0 2px 18px #000a; }
+  .line.out { animation:out .45s ease forwards; }
+  .w { display:inline-block; overflow:hidden; vertical-align:bottom; padding:0 .12em .1em; margin-bottom:-.1em; }
+  .w > span { display:inline-block; transform:translateY(100%); opacity:0; transition:transform .5s cubic-bezier(.16,1,.3,1), opacity .3s, text-shadow .2s; }
+  .w.on > span { transform:none; opacity:.95; }
+  .w.now > span { opacity:1; text-shadow:0 0 14px var(--glow), 0 1px 3px #000c; }
+  .line.chorus { font-size:clamp(18px, 2.6vw, 34px); font-weight:800; }
+  @keyframes out { to { opacity:0; transform:translateY(-.3em); filter:blur(6px); } }
+  body[data-scene=arena] .line { font-family:Anton; font-weight:400; letter-spacing:.03em; text-transform:uppercase; }
+  body[data-scene=meadow] .line, body[data-scene=dusk] .line { font-family:Syne; font-weight:800; }
+  body[data-scene=raymarch] .line { font-family:Unbounded; font-weight:800; letter-spacing:-.02em; text-transform:uppercase; font-size:clamp(13px, 1.6vw, 22px); }
+  body[data-scene=highway3d] .line { font-family:'Space Grotesk'; font-weight:700; }
+  #hud { position:fixed; inset:0; z-index:1; pointer-events:none; }
+
+  /* ---------- title card ---------- */
+  #card { position:fixed; left:0; right:0; top:50%; transform:translateY(-50%); z-index:3; pointer-events:none; text-align:center; padding:0 8vw;
+          opacity:0; transition:opacity 1s, letter-spacing 7s linear; }
+  #card.show { opacity:1; }
+  #cardNum { font:600 11px Inter; letter-spacing:.5em; opacity:.65; }
+  #cardTitle { margin:12px 0 0; font:800 clamp(44px, 9vw, 150px)/.9 Inter; letter-spacing:-.045em; text-shadow:0 6px 60px #000c; }
+  body[data-scene=arena] #cardTitle { font-family:Anton; font-weight:400; letter-spacing:0; text-transform:uppercase; }
+  body[data-scene=meadow] #cardTitle, body[data-scene=dusk] #cardTitle { font-family:Syne; }
+  body[data-scene=raymarch] #cardTitle { font-family:Unbounded; letter-spacing:-.05em; text-transform:uppercase; }
+  body[data-scene=highway3d] #cardTitle { font-family:'Space Grotesk'; font-weight:700; }
+  #cardStory { margin:18px auto 0; max-width:620px; font:500 clamp(14px, 1.6vw, 19px)/1.45 Inter; opacity:.85; text-shadow:0 2px 14px #000; }
+  #cardMeta { margin-top:14px; font:600 10.5px Inter; letter-spacing:.3em; text-transform:uppercase; opacity:.5; }
+
+  /* ---------- start ---------- */
+  #start { position:fixed; inset:0; z-index:8; display:grid; place-items:center; cursor:pointer; background:radial-gradient(ellipse at center, #0000 0%, #050308cc 70%);
+           transition:opacity .8s; }
+  #start.gone { opacity:0; pointer-events:none; }
+  #start .b { text-align:center; margin-top:34vh; }
+  #start .go { display:inline-flex; align-items:center; gap:12px; padding:16px 28px; border-radius:40px; background:#fff; color:#050308;
+               font:800 14px Inter; letter-spacing:.3em; box-shadow:0 0 80px #ffffff55; animation:pulse 2s ease-in-out infinite; }
+  #start p { margin:14px 0 0; font:500 12px Inter; opacity:.6; letter-spacing:.08em; }
+  @keyframes pulse { 50% { box-shadow:0 0 120px #ffffffaa; transform:scale(1.03); } }
+
+  /* ---------- controls ---------- */
+  .bottom { position:fixed; left:0; right:0; bottom:0; z-index:5; padding:22px 20px calc(16px + env(safe-area-inset-bottom)); background:linear-gradient(#0000, #000d); }
+  .row { display:flex; align-items:center; gap:14px; max-width:1100px; margin:0 auto; }
+  .now { flex:1; min-width:0; display:flex; align-items:baseline; gap:10px; }
+  #nowNum { font:800 12px Inter; opacity:.5; }
+  .now b { font:700 15px Inter; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  #nowSec { font:600 10px Inter; letter-spacing:.2em; text-transform:uppercase; opacity:.55; white-space:nowrap; }
+  .ctl { display:flex; gap:4px; align-items:center; }
+  .ctl button { border:0; background:none; color:#fff; width:42px; height:42px; border-radius:50%; cursor:pointer; display:grid; place-items:center; }
+  .ctl svg { width:18px; height:18px; fill:#fff; }
+  .ctl button.play { background:#fff; } .ctl button.play svg { fill:#050308; }
+  .ic-pause { display:none; } body.playing .ic-pause { display:block; } body.playing .ic-play { display:none; }
+  .time { font:500 11px Inter; font-variant-numeric:tabular-nums; opacity:.6; width:84px; text-align:right; }
+  .seek { position:relative; height:20px; max-width:1100px; margin:0 auto 8px; cursor:pointer; touch-action:none; }
+  .seek .track { position:absolute; left:0; right:0; top:9px; height:3px; border-radius:2px; background:#ffffff26; overflow:hidden; }
+  .seek .fill { position:absolute; left:0; top:0; bottom:0; width:0; background:#fff; }
+  .seek .mk { position:absolute; top:7px; height:7px; border-radius:2px; pointer-events:none; }
+  .seek .mk.drop { background:color-mix(in srgb, var(--glow) 60%, transparent); }
+  .seek .mk.chorus { background:#ffffff22; }
+
+  /* ---------- drawer ---------- */
+  #drawer { position:fixed; top:0; right:0; bottom:0; width:min(400px, 94vw); z-index:9; background:#08060ecc; backdrop-filter:blur(24px) saturate(1.4);
+            transform:translateX(105%); transition:transform .45s cubic-bezier(.16,1,.3,1); padding:calc(18px + env(safe-area-inset-top)) 14px 18px;
+            overflow-y:auto; border-left:1px solid #ffffff12; }
+  #drawer.open { transform:none; }
+  #drawer h3 { margin:6px 6px 16px; font:800 11px Inter; letter-spacing:.4em; opacity:.6; display:flex; justify-content:space-between; align-items:center; }
+  .card { display:flex; gap:13px; align-items:center; padding:11px; border-radius:16px; cursor:pointer; margin-bottom:4px; transition:background .2s; }
+  .card:hover { background:#ffffff0f; } .card.active { background:#ffffff17; }
+  .sw { width:56px; height:56px; border-radius:12px; flex:none; display:grid; place-items:center; font:800 15px Inter; box-shadow:inset 0 0 0 1px #ffffff22; }
+  .card .i { flex:1; min-width:0; }
+  .card b { display:block; font:700 15px Inter; }
+  .card small { display:block; font:500 11px Inter; opacity:.55; margin-top:3px; }
+  .card .story { font:400 12px/1.4 Inter; opacity:.8; margin-top:6px; }
+  .card a { color:#fff; text-decoration:none; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:#ffffff12; flex:none; font:700 15px Inter; }
+  .card a:hover { background:#fff; color:#050308; }
+  .dlall { display:block; text-align:center; margin:16px 6px 4px; padding:12px; border-radius:14px; background:#fff; color:#050308; font:800 12px Inter; letter-spacing:.12em; text-decoration:none; }
+  .credit { font:400 11px/1.6 Inter; opacity:.45; margin:16px 8px 0; }
+  #scrim { position:fixed; inset:0; z-index:8; background:#0007; display:none; } #scrim.open { display:block; }
+  body.still .top, body.still .bottom { display:none; }
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud"></div>
+<div id="card"><div id="cardNum"></div><h1 id="cardTitle"></h1><p id="cardStory"></p><div id="cardMeta"></div></div>
+<div id="lyrics"></div>
+
+<div class="top ui">
+  <div class="brand">NIGHT DRIVE <i>III</i></div>
+  <div class="icons">
+    <button class="ib" id="flashBtn" title="Calm mode: no flashes or shake">FLASH</button>
+    <button class="ib" id="fsBtn" title="Fullscreen (F)">⛶</button>
+    <button class="ib" id="listBtn">TRACKS</button>
+  </div>
+</div>
+
+<div class="bottom ui">
+  <div class="seek" id="seek"><div class="track"><div class="fill" id="fill"></div></div></div>
+  <div class="row">
+    <div class="now"><span id="nowNum"></span><b id="nowTitle">—</b><span id="nowSec"></span></div>
+    <div class="ctl">
+      <button id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button id="play" class="play" aria-label="Play/pause"><svg class="ic-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg><svg class="ic-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+      <button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="time" id="time">0:00 / 0:00</div>
+  </div>
+</div>
+
+<div id="scrim"></div>
+<aside id="drawer">
+  <h3>TRACKS <button class="ib" id="closeBtn">✕</button></h3>
+  <div id="list"></div>
+  <a class="dlall" href="media/night-drive-iii.zip" download>DOWNLOAD ALL MP3s</a>
+  <div class="credit">Lyrics, song structure and real-time music videos by Claude. Vocals and production generated with ElevenLabs Music. Every frame is rendered live in your browser with WebGL and synced to the audio.</div>
+</aside>
+
+<div id="start"><div class="b"><div class="go">▶&nbsp; PLAY</div><p>Sound on · fullscreen recommended</p></div></div>
+<audio id="audio" preload="auto"></audio>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

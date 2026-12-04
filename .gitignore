@@ -1,0 +1,54 @@
+# Audio, video, images, renders (none of these are in the repo; see README "What's not in the repo")
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.webm
+*.m3u8
+*.jpg
+*.jpeg
+*.png
+*.exr
+*.hdr
+*.npy
+renders/
+site/video/
+site/media/
+site/lab/new/
+site/lab/before_after/
+web/media/
+v4/render/
+v4/stills/
+v4/graded/
+v4/out/
+v4/refs/
+
+# Blender files, downloaded assets, local Blender copy
+*.blend
+*.blend1
+blender/assets/
+blender/tools/Blender.app/
+*.dylib
+v4/plates/lift
+
+# Third-party libraries and fonts (fetch them yourself)
+web/vendor/
+site/hls.min.js
+*.woff2
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# Secrets and local state
+.env
+.env.*
+.dev.vars
+.wrangler/
+*.log
+.DS_Store

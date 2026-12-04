@@ -1,0 +1,1098 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]\n{emotional piano, door closing, reversed vocal textures}\nThe last time",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "melodic future bass",
+     "emotional",
+     "150 bpm half-time",
+     "D minor",
+     "ethereal clear female vocal",
+     "lush supersaw chords",
+     "pitched vocal chops",
+     "cinematic",
+     "clean punchy mix",
+     "uncluttered arrangement",
+     "professional mastering",
+     "great production quality",
+     "memorable catchy topline",
+     "radio hit"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 1]\nYou called out from the doorway\nKeys already in your hand\nSomething 'bout the groceries\nSomething 'bout the plans",
+    "duration_ms": 24000,
+    "positive_styles": [
+     "intimate breathy female vocal",
+     "piano",
+     "soft trap hi-hats",
+     "sub bass"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Pre-Chorus]\nAnd I didn't look up\nNo, I didn't look up\n{snare build, riser, vocal swell}",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "building tension",
+     "snare roll",
+     "riser"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nIf I knew it was the last time\nI'd have run to the door\nIf I knew it was the last time\nI'd have held you a little more",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "powerful emotional chorus",
+     "soaring female vocal",
+     "lush chords"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{massive future bass drop, pitched vocal chop 'last time', wobbling supersaw chords, heavy half-time drums}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "massive future bass drop",
+     "wobbling supersaw chords",
+     "pitched vocal chop melody",
+     "hard half-time drums",
+     "euphoric and emotional"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 2]\nNow I leave the porch light burning\nLike you're only running late\nEvery headlight on the ceiling\nLooks like you, and then it fades",
+    "duration_ms": 24000,
+    "positive_styles": [
+     "female vocal",
+     "glitchy percussion",
+     "warm sub bass",
+     "plucks"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Bridge]\nNobody tells you\nNobody tells you\nIt's the last time\nTill it's gone\n{huge build}",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "emotional bridge",
+     "piano and vocal",
+     "huge build up"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nIf I knew it was the last time\nI'd have run to the door\nIf I knew it was the last time\nI'd have held you a little more",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "final chorus",
+     "belted vocals",
+     "euphoric"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{final drop, heavier, supersaw chords and vocal chops 'last time'}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "massive future bass drop",
+     "supersaw chords",
+     "vocal chops",
+     "heavy drums",
+     "climax"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]\nA little more\n{piano fades, door opens}",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "emotional outro",
+     "piano",
+     "fade out"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{emotional",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "piano,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "door",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "closing,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "reversed",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "vocal",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "textures}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "The",
+   "start_ms": 780,
+   "end_ms": 2040
+  },
+  {
+   "word": "last",
+   "start_ms": 3200,
+   "end_ms": 3400
+  },
+  {
+   "word": "time",
+   "start_ms": 12320,
+   "end_ms": 12380
+  },
+  {
+   "word": "You",
+   "start_ms": 12380,
+   "end_ms": 12540
+  },
+  {
+   "word": "called",
+   "start_ms": 12700,
+   "end_ms": 13620
+  },
+  {
+   "word": "out",
+   "start_ms": 13680,
+   "end_ms": 13860
+  },
+  {
+   "word": "from",
+   "start_ms": 13960,
+   "end_ms": 14140
+  },
+  {
+   "word": "the",
+   "start_ms": 14180,
+   "end_ms": 14300
+  },
+  {
+   "word": "doorway",
+   "start_ms": 14400,
+   "end_ms": 15780
+  },
+  {
+   "word": "Keys",
+   "start_ms": 17540,
+   "end_ms": 18000
+  },
+  {
+   "word": "already",
+   "start_ms": 18040,
+   "end_ms": 18800
+  },
+  {
+   "word": "in",
+   "start_ms": 18840,
+   "end_ms": 18900
+  },
+  {
+   "word": "your",
+   "start_ms": 18980,
+   "end_ms": 19120
+  },
+  {
+   "word": "hand",
+   "start_ms": 19180,
+   "end_ms": 19780
+  },
+  {
+   "word": "Something",
+   "start_ms": 23880,
+   "end_ms": 24700
+  },
+  {
+   "word": "'bout",
+   "start_ms": 24740,
+   "end_ms": 25160
+  },
+  {
+   "word": "the",
+   "start_ms": 25220,
+   "end_ms": 25440
+  },
+  {
+   "word": "groceries",
+   "start_ms": 25580,
+   "end_ms": 27580
+  },
+  {
+   "word": "Something",
+   "start_ms": 30320,
+   "end_ms": 31120
+  },
+  {
+   "word": "'bout",
+   "start_ms": 31160,
+   "end_ms": 31580
+  },
+  {
+   "word": "the",
+   "start_ms": 31640,
+   "end_ms": 31860
+  },
+  {
+   "word": "plans",
+   "start_ms": 31960,
+   "end_ms": 32740
+  },
+  {
+   "word": "And",
+   "start_ms": 36380,
+   "end_ms": 36560
+  },
+  {
+   "word": "I",
+   "start_ms": 36640,
+   "end_ms": 36720
+  },
+  {
+   "word": "didn't",
+   "start_ms": 36800,
+   "end_ms": 37540
+  },
+  {
+   "word": "look",
+   "start_ms": 37560,
+   "end_ms": 37980
+  },
+  {
+   "word": "up",
+   "start_ms": 38080,
+   "end_ms": 38360
+  },
+  {
+   "word": "No,",
+   "start_ms": 39600,
+   "end_ms": 39720
+  },
+  {
+   "word": "I",
+   "start_ms": 39820,
+   "end_ms": 39960
+  },
+  {
+   "word": "didn't",
+   "start_ms": 43240,
+   "end_ms": 43900
+  },
+  {
+   "word": "look",
+   "start_ms": 43980,
+   "end_ms": 44400
+  },
+  {
+   "word": "up",
+   "start_ms": 44560,
+   "end_ms": 44980
+  },
+  {
+   "word": "{snare",
+   "start_ms": 44980,
+   "end_ms": 44980
+  },
+  {
+   "word": "build,",
+   "start_ms": 44980,
+   "end_ms": 44980
+  },
+  {
+   "word": "riser,",
+   "start_ms": 44980,
+   "end_ms": 44980
+  },
+  {
+   "word": "vocal",
+   "start_ms": 44980,
+   "end_ms": 44980
+  },
+  {
+   "word": "swell}",
+   "start_ms": 44980,
+   "end_ms": 44980
+  },
+  {
+   "word": "If",
+   "start_ms": 49240,
+   "end_ms": 49360
+  },
+  {
+   "word": "I",
+   "start_ms": 49440,
+   "end_ms": 49480
+  },
+  {
+   "word": "knew",
+   "start_ms": 49580,
+   "end_ms": 49780
+  },
+  {
+   "word": "it",
+   "start_ms": 49820,
+   "end_ms": 49960
+  },
+  {
+   "word": "was",
+   "start_ms": 50000,
+   "end_ms": 50180
+  },
+  {
+   "word": "the",
+   "start_ms": 50240,
+   "end_ms": 50340
+  },
+  {
+   "word": "last",
+   "start_ms": 50420,
+   "end_ms": 50720
+  },
+  {
+   "word": "time",
+   "start_ms": 50840,
+   "end_ms": 51520
+  },
+  {
+   "word": "I'd",
+   "start_ms": 52420,
+   "end_ms": 52560
+  },
+  {
+   "word": "have",
+   "start_ms": 52600,
+   "end_ms": 52780
+  },
+  {
+   "word": "run",
+   "start_ms": 52840,
+   "end_ms": 53120
+  },
+  {
+   "word": "to",
+   "start_ms": 53180,
+   "end_ms": 53340
+  },
+  {
+   "word": "the",
+   "start_ms": 53400,
+   "end_ms": 53460
+  },
+  {
+   "word": "door",
+   "start_ms": 53620,
+   "end_ms": 53980
+  },
+  {
+   "word": "If",
+   "start_ms": 55640,
+   "end_ms": 55760
+  },
+  {
+   "word": "I",
+   "start_ms": 55820,
+   "end_ms": 55900
+  },
+  {
+   "word": "knew",
+   "start_ms": 55980,
+   "end_ms": 56200
+  },
+  {
+   "word": "it",
+   "start_ms": 56240,
+   "end_ms": 56360
+  },
+  {
+   "word": "was",
+   "start_ms": 56420,
+   "end_ms": 56580
+  },
+  {
+   "word": "the",
+   "start_ms": 56620,
+   "end_ms": 56720
+  },
+  {
+   "word": "last",
+   "start_ms": 56820,
+   "end_ms": 57120
+  },
+  {
+   "word": "time",
+   "start_ms": 57240,
+   "end_ms": 57980
+  },
+  {
+   "word": "I'd",
+   "start_ms": 58820,
+   "end_ms": 59000
+  },
+  {
+   "word": "have",
+   "start_ms": 59020,
+   "end_ms": 59180
+  },
+  {
+   "word": "held",
+   "start_ms": 59220,
+   "end_ms": 59600
+  },
+  {
+   "word": "you",
+   "start_ms": 59660,
+   "end_ms": 59740
+  },
+  {
+   "word": "a",
+   "start_ms": 59800,
+   "end_ms": 59800
+  },
+  {
+   "word": "little",
+   "start_ms": 59800,
+   "end_ms": 60320
+  },
+  {
+   "word": "more",
+   "start_ms": 60380,
+   "end_ms": 60780
+  },
+  {
+   "word": "{massive",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "future",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "bass",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "drop,",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "pitched",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "vocal",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "chop",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "'last",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "time',",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "wobbling",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "supersaw",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "chords,",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "heavy",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "half-time",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "drums}",
+   "start_ms": 60780,
+   "end_ms": 60780
+  },
+  {
+   "word": "Now",
+   "start_ms": 103620,
+   "end_ms": 103760
+  },
+  {
+   "word": "I",
+   "start_ms": 103820,
+   "end_ms": 103960
+  },
+  {
+   "word": "leave",
+   "start_ms": 104020,
+   "end_ms": 104240
+  },
+  {
+   "word": "the",
+   "start_ms": 104320,
+   "end_ms": 104460
+  },
+  {
+   "word": "porch",
+   "start_ms": 104560,
+   "end_ms": 104880
+  },
+  {
+   "word": "light",
+   "start_ms": 104940,
+   "end_ms": 105140
+  },
+  {
+   "word": "burning",
+   "start_ms": 105220,
+   "end_ms": 106220
+  },
+  {
+   "word": "Like",
+   "start_ms": 106800,
+   "end_ms": 106980
+  },
+  {
+   "word": "you're",
+   "start_ms": 107040,
+   "end_ms": 107220
+  },
+  {
+   "word": "only",
+   "start_ms": 107300,
+   "end_ms": 107760
+  },
+  {
+   "word": "running",
+   "start_ms": 107860,
+   "end_ms": 108320
+  },
+  {
+   "word": "late",
+   "start_ms": 108380,
+   "end_ms": 108780
+  },
+  {
+   "word": "Every",
+   "start_ms": 110060,
+   "end_ms": 110340
+  },
+  {
+   "word": "headlight",
+   "start_ms": 110440,
+   "end_ms": 111060
+  },
+  {
+   "word": "on",
+   "start_ms": 111120,
+   "end_ms": 111340
+  },
+  {
+   "word": "the",
+   "start_ms": 111380,
+   "end_ms": 111480
+  },
+  {
+   "word": "ceiling",
+   "start_ms": 111600,
+   "end_ms": 112580
+  },
+  {
+   "word": "Looks",
+   "start_ms": 113160,
+   "end_ms": 113360
+  },
+  {
+   "word": "like",
+   "start_ms": 113420,
+   "end_ms": 113620
+  },
+  {
+   "word": "you,",
+   "start_ms": 113680,
+   "end_ms": 113920
+  },
+  {
+   "word": "and",
+   "start_ms": 114020,
+   "end_ms": 114180
+  },
+  {
+   "word": "then",
+   "start_ms": 114240,
+   "end_ms": 114460
+  },
+  {
+   "word": "it",
+   "start_ms": 114520,
+   "end_ms": 114700
+  },
+  {
+   "word": "fades",
+   "start_ms": 114800,
+   "end_ms": 116160
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 120360,
+   "end_ms": 121280
+  },
+  {
+   "word": "tells",
+   "start_ms": 121380,
+   "end_ms": 122020
+  },
+  {
+   "word": "you",
+   "start_ms": 122140,
+   "end_ms": 122360
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 123600,
+   "end_ms": 124500
+  },
+  {
+   "word": "tells",
+   "start_ms": 124660,
+   "end_ms": 125240
+  },
+  {
+   "word": "you",
+   "start_ms": 125340,
+   "end_ms": 125560
+  },
+  {
+   "word": "It's",
+   "start_ms": 127200,
+   "end_ms": 127380
+  },
+  {
+   "word": "the",
+   "start_ms": 127420,
+   "end_ms": 127540
+  },
+  {
+   "word": "last",
+   "start_ms": 127640,
+   "end_ms": 128340
+  },
+  {
+   "word": "time",
+   "start_ms": 128440,
+   "end_ms": 129380
+  },
+  {
+   "word": "Till",
+   "start_ms": 130320,
+   "end_ms": 130580
+  },
+  {
+   "word": "it's",
+   "start_ms": 130620,
+   "end_ms": 130800
+  },
+  {
+   "word": "gone",
+   "start_ms": 130840,
+   "end_ms": 131320
+  },
+  {
+   "word": "{huge",
+   "start_ms": 131320,
+   "end_ms": 131320
+  },
+  {
+   "word": "build}",
+   "start_ms": 131320,
+   "end_ms": 131320
+  },
+  {
+   "word": "If",
+   "start_ms": 134060,
+   "end_ms": 134200
+  },
+  {
+   "word": "I",
+   "start_ms": 134300,
+   "end_ms": 134360
+  },
+  {
+   "word": "knew",
+   "start_ms": 134420,
+   "end_ms": 134820
+  },
+  {
+   "word": "it",
+   "start_ms": 134900,
+   "end_ms": 135080
+  },
+  {
+   "word": "was",
+   "start_ms": 135220,
+   "end_ms": 135580
+  },
+  {
+   "word": "the",
+   "start_ms": 135660,
+   "end_ms": 135900
+  },
+  {
+   "word": "last",
+   "start_ms": 136000,
+   "end_ms": 136320
+  },
+  {
+   "word": "time",
+   "start_ms": 136420,
+   "end_ms": 137180
+  },
+  {
+   "word": "I'd",
+   "start_ms": 138880,
+   "end_ms": 139000
+  },
+  {
+   "word": "have",
+   "start_ms": 139040,
+   "end_ms": 139180
+  },
+  {
+   "word": "run",
+   "start_ms": 139240,
+   "end_ms": 139520
+  },
+  {
+   "word": "to",
+   "start_ms": 139620,
+   "end_ms": 139780
+  },
+  {
+   "word": "the",
+   "start_ms": 139820,
+   "end_ms": 139900
+  },
+  {
+   "word": "door",
+   "start_ms": 140000,
+   "end_ms": 140440
+  },
+  {
+   "word": "If",
+   "start_ms": 140480,
+   "end_ms": 140600
+  },
+  {
+   "word": "I",
+   "start_ms": 140680,
+   "end_ms": 140740
+  },
+  {
+   "word": "knew",
+   "start_ms": 140780,
+   "end_ms": 141160
+  },
+  {
+   "word": "it",
+   "start_ms": 141300,
+   "end_ms": 141560
+  },
+  {
+   "word": "was",
+   "start_ms": 141640,
+   "end_ms": 141980
+  },
+  {
+   "word": "the",
+   "start_ms": 142080,
+   "end_ms": 142260
+  },
+  {
+   "word": "last",
+   "start_ms": 142380,
+   "end_ms": 142680
+  },
+  {
+   "word": "time",
+   "start_ms": 142780,
+   "end_ms": 143620
+  },
+  {
+   "word": "I'd",
+   "start_ms": 145260,
+   "end_ms": 145400
+  },
+  {
+   "word": "have",
+   "start_ms": 145420,
+   "end_ms": 145560
+  },
+  {
+   "word": "held",
+   "start_ms": 145580,
+   "end_ms": 146020
+  },
+  {
+   "word": "you",
+   "start_ms": 146060,
+   "end_ms": 146160
+  },
+  {
+   "word": "a",
+   "start_ms": 146280,
+   "end_ms": 146340
+  },
+  {
+   "word": "little",
+   "start_ms": 146420,
+   "end_ms": 146740
+  },
+  {
+   "word": "more",
+   "start_ms": 146820,
+   "end_ms": 147180
+  },
+  {
+   "word": "{final",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "drop,",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "heavier,",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "supersaw",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "chords",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "and",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "vocal",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "chops",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "'last",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "time'}",
+   "start_ms": 147180,
+   "end_ms": 147180
+  },
+  {
+   "word": "A",
+   "start_ms": 184620,
+   "end_ms": 184720
+  },
+  {
+   "word": "little",
+   "start_ms": 184800,
+   "end_ms": 185120
+  },
+  {
+   "word": "more",
+   "start_ms": 185240,
+   "end_ms": 186140
+  },
+  {
+   "word": "{piano",
+   "start_ms": 186140,
+   "end_ms": 186140
+  },
+  {
+   "word": "fades,",
+   "start_ms": 186140,
+   "end_ms": 186140
+  },
+  {
+   "word": "door",
+   "start_ms": 186140,
+   "end_ms": 186140
+  },
+  {
+   "word": "opens}",
+   "start_ms": 186140,
+   "end_ms": 186140
+  }
+ ],
+ "waveform_visual": null
+}

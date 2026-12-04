@@ -1,0 +1,999 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]\n{rolling percussion, shaker, rumbling kick, filtered bassline}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "tech house",
+     "bass house",
+     "club banger",
+     "126 bpm",
+     "G minor",
+     "confident cool male vocal",
+     "rolling groovy bassline",
+     "punchy kick",
+     "clean punchy mix",
+     "uncluttered arrangement",
+     "professional mastering",
+     "great production quality",
+     "memorable catchy topline",
+     "radio hit"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse]\nLast song, they said that an hour ago\nLast song, but the bass won't let us go\nShoes in my hand and my phone on one\nNobody here thinks the night is done",
+    "duration_ms": 22000,
+    "positive_styles": [
+     "groovy tech house verse",
+     "rhythmic half-spoken male vocal",
+     "rolling bassline",
+     "tight percussion"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Build]\nThey're counting down, so are we\nThree, two, one\n{snare build, filter sweep}",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "club build-up",
+     "snare roll",
+     "filter sweep",
+     "tension"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Hook]\nThey turned the lights on\nNobody moved\nThey turned the lights on\nNobody moved",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "catchy sultry female vocal hook",
+     "chanted",
+     "punchy"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{rolling filthy bassline, punchy kick, vocal chop 'nobody moved', cowbell groove}",
+    "duration_ms": 32000,
+    "positive_styles": [
+     "massive bass house drop",
+     "wobbling rolling bassline",
+     "punchy kick and clap",
+     "vocal chop hook",
+     "cowbell",
+     "dancefloor energy"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 2]\nBartender's wiping the same glass twice\nDJ looks up like, alright, alright\nOne more, one more, the whole room shouts\nHe smiles and the bass comes back around",
+    "duration_ms": 22000,
+    "positive_styles": [
+     "groovy verse",
+     "male vocal",
+     "percussion",
+     "bassline"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Breakdown]\nCan't find my friends\nCan't find my coat\nDon't really care\nDon't wanna go\n{filtered vocal, tension, drum roll}",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "breakdown",
+     "filtered vocals",
+     "tension build"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Hook]\nThey turned the lights on\nNobody moved\nThey turned the lights on\nNobody moved",
+    "duration_ms": 12000,
+    "positive_styles": [
+     "catchy female hook",
+     "chanted"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{final drop, heaviest bassline, vocal chops 'nobody moved'}",
+    "duration_ms": 32000,
+    "positive_styles": [
+     "massive bass house drop",
+     "rolling bassline",
+     "punchy drums",
+     "vocal chops",
+     "peak time"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]\n{percussion and bassline fade, DJ-friendly outro}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "DJ outro",
+     "percussion",
+     "fade"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{rolling",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "percussion,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "shaker,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "rumbling",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "kick,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "filtered",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "bassline}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Last",
+   "start_ms": 15260,
+   "end_ms": 15580
+  },
+  {
+   "word": "song,",
+   "start_ms": 15680,
+   "end_ms": 16000
+  },
+  {
+   "word": "they",
+   "start_ms": 16180,
+   "end_ms": 16320
+  },
+  {
+   "word": "said",
+   "start_ms": 16400,
+   "end_ms": 16620
+  },
+  {
+   "word": "that",
+   "start_ms": 16700,
+   "end_ms": 16860
+  },
+  {
+   "word": "an",
+   "start_ms": 16940,
+   "end_ms": 17100
+  },
+  {
+   "word": "hour",
+   "start_ms": 17160,
+   "end_ms": 17400
+  },
+  {
+   "word": "ago",
+   "start_ms": 17480,
+   "end_ms": 17800
+  },
+  {
+   "word": "Last",
+   "start_ms": 19020,
+   "end_ms": 19420
+  },
+  {
+   "word": "song,",
+   "start_ms": 19500,
+   "end_ms": 19740
+  },
+  {
+   "word": "but",
+   "start_ms": 19980,
+   "end_ms": 20200
+  },
+  {
+   "word": "the",
+   "start_ms": 20240,
+   "end_ms": 20340
+  },
+  {
+   "word": "bass",
+   "start_ms": 20460,
+   "end_ms": 20740
+  },
+  {
+   "word": "won't",
+   "start_ms": 20780,
+   "end_ms": 20980
+  },
+  {
+   "word": "let",
+   "start_ms": 21020,
+   "end_ms": 21160
+  },
+  {
+   "word": "us",
+   "start_ms": 21220,
+   "end_ms": 21340
+  },
+  {
+   "word": "go",
+   "start_ms": 21440,
+   "end_ms": 21600
+  },
+  {
+   "word": "Shoes",
+   "start_ms": 22820,
+   "end_ms": 23320
+  },
+  {
+   "word": "in",
+   "start_ms": 23380,
+   "end_ms": 23520
+  },
+  {
+   "word": "my",
+   "start_ms": 23560,
+   "end_ms": 23760
+  },
+  {
+   "word": "hand",
+   "start_ms": 23780,
+   "end_ms": 24100
+  },
+  {
+   "word": "and",
+   "start_ms": 24320,
+   "end_ms": 24460
+  },
+  {
+   "word": "my",
+   "start_ms": 24520,
+   "end_ms": 24620
+  },
+  {
+   "word": "phone",
+   "start_ms": 24720,
+   "end_ms": 25000
+  },
+  {
+   "word": "on",
+   "start_ms": 25060,
+   "end_ms": 25200
+  },
+  {
+   "word": "one",
+   "start_ms": 25300,
+   "end_ms": 25580
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 26680,
+   "end_ms": 27560
+  },
+  {
+   "word": "here",
+   "start_ms": 27640,
+   "end_ms": 27840
+  },
+  {
+   "word": "thinks",
+   "start_ms": 28040,
+   "end_ms": 28320
+  },
+  {
+   "word": "the",
+   "start_ms": 28380,
+   "end_ms": 28500
+  },
+  {
+   "word": "night",
+   "start_ms": 28580,
+   "end_ms": 28840
+  },
+  {
+   "word": "is",
+   "start_ms": 28880,
+   "end_ms": 29020
+  },
+  {
+   "word": "done",
+   "start_ms": 29060,
+   "end_ms": 29360
+  },
+  {
+   "word": "They're",
+   "start_ms": 38260,
+   "end_ms": 38480
+  },
+  {
+   "word": "counting",
+   "start_ms": 38540,
+   "end_ms": 38980
+  },
+  {
+   "word": "down,",
+   "start_ms": 39060,
+   "end_ms": 39480
+  },
+  {
+   "word": "so",
+   "start_ms": 39620,
+   "end_ms": 39740
+  },
+  {
+   "word": "are",
+   "start_ms": 39820,
+   "end_ms": 39980
+  },
+  {
+   "word": "we",
+   "start_ms": 40100,
+   "end_ms": 40300
+  },
+  {
+   "word": "Three,",
+   "start_ms": 41940,
+   "end_ms": 42240
+  },
+  {
+   "word": "two,",
+   "start_ms": 54780,
+   "end_ms": 54980
+  },
+  {
+   "word": "one",
+   "start_ms": 55300,
+   "end_ms": 55460
+  },
+  {
+   "word": "{snare",
+   "start_ms": 55460,
+   "end_ms": 55460
+  },
+  {
+   "word": "build,",
+   "start_ms": 55460,
+   "end_ms": 55460
+  },
+  {
+   "word": "filter",
+   "start_ms": 55460,
+   "end_ms": 55460
+  },
+  {
+   "word": "sweep}",
+   "start_ms": 55460,
+   "end_ms": 55460
+  },
+  {
+   "word": "They",
+   "start_ms": 57400,
+   "end_ms": 57540
+  },
+  {
+   "word": "turned",
+   "start_ms": 57600,
+   "end_ms": 57880
+  },
+  {
+   "word": "the",
+   "start_ms": 57900,
+   "end_ms": 57980
+  },
+  {
+   "word": "lights",
+   "start_ms": 58120,
+   "end_ms": 58560
+  },
+  {
+   "word": "on",
+   "start_ms": 58680,
+   "end_ms": 59020
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 59280,
+   "end_ms": 59920
+  },
+  {
+   "word": "moved",
+   "start_ms": 59980,
+   "end_ms": 60300
+  },
+  {
+   "word": "They",
+   "start_ms": 76420,
+   "end_ms": 84160
+  },
+  {
+   "word": "turned",
+   "start_ms": 84260,
+   "end_ms": 84540
+  },
+  {
+   "word": "the",
+   "start_ms": 84560,
+   "end_ms": 84680
+  },
+  {
+   "word": "lights",
+   "start_ms": 84740,
+   "end_ms": 85220
+  },
+  {
+   "word": "on",
+   "start_ms": 85320,
+   "end_ms": 85580
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 87660,
+   "end_ms": 87920
+  },
+  {
+   "word": "moved",
+   "start_ms": 88540,
+   "end_ms": 99200
+  },
+  {
+   "word": "{rolling",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "filthy",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "bassline,",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "punchy",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "kick,",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "vocal",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "chop",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "'nobody",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "moved',",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "cowbell",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "groove}",
+   "start_ms": 99200,
+   "end_ms": 99200
+  },
+  {
+   "word": "Bartender's",
+   "start_ms": 99280,
+   "end_ms": 99960
+  },
+  {
+   "word": "wiping",
+   "start_ms": 100020,
+   "end_ms": 100440
+  },
+  {
+   "word": "the",
+   "start_ms": 100500,
+   "end_ms": 100600
+  },
+  {
+   "word": "same",
+   "start_ms": 100700,
+   "end_ms": 101300
+  },
+  {
+   "word": "glass",
+   "start_ms": 101400,
+   "end_ms": 101780
+  },
+  {
+   "word": "twice",
+   "start_ms": 101880,
+   "end_ms": 102320
+  },
+  {
+   "word": "DJ",
+   "start_ms": 103100,
+   "end_ms": 103520
+  },
+  {
+   "word": "looks",
+   "start_ms": 103560,
+   "end_ms": 103800
+  },
+  {
+   "word": "up",
+   "start_ms": 103900,
+   "end_ms": 104020
+  },
+  {
+   "word": "like,",
+   "start_ms": 104080,
+   "end_ms": 104300
+  },
+  {
+   "word": "alright,",
+   "start_ms": 104380,
+   "end_ms": 105220
+  },
+  {
+   "word": "alright",
+   "start_ms": 105300,
+   "end_ms": 105760
+  },
+  {
+   "word": "One",
+   "start_ms": 106920,
+   "end_ms": 107080
+  },
+  {
+   "word": "more,",
+   "start_ms": 107160,
+   "end_ms": 107360
+  },
+  {
+   "word": "one",
+   "start_ms": 107420,
+   "end_ms": 107540
+  },
+  {
+   "word": "more,",
+   "start_ms": 107600,
+   "end_ms": 108040
+  },
+  {
+   "word": "the",
+   "start_ms": 108140,
+   "end_ms": 108280
+  },
+  {
+   "word": "whole",
+   "start_ms": 108360,
+   "end_ms": 108920
+  },
+  {
+   "word": "room",
+   "start_ms": 109080,
+   "end_ms": 109360
+  },
+  {
+   "word": "shouts",
+   "start_ms": 109460,
+   "end_ms": 109940
+  },
+  {
+   "word": "He",
+   "start_ms": 110220,
+   "end_ms": 110360
+  },
+  {
+   "word": "smiles",
+   "start_ms": 110420,
+   "end_ms": 110960
+  },
+  {
+   "word": "and",
+   "start_ms": 111000,
+   "end_ms": 111160
+  },
+  {
+   "word": "the",
+   "start_ms": 111220,
+   "end_ms": 111300
+  },
+  {
+   "word": "bass",
+   "start_ms": 111440,
+   "end_ms": 111800
+  },
+  {
+   "word": "comes",
+   "start_ms": 111940,
+   "end_ms": 112300
+  },
+  {
+   "word": "back",
+   "start_ms": 112400,
+   "end_ms": 112680
+  },
+  {
+   "word": "around",
+   "start_ms": 112900,
+   "end_ms": 113680
+  },
+  {
+   "word": "Can't",
+   "start_ms": 114260,
+   "end_ms": 114480
+  },
+  {
+   "word": "find",
+   "start_ms": 114560,
+   "end_ms": 114840
+  },
+  {
+   "word": "my",
+   "start_ms": 114920,
+   "end_ms": 115100
+  },
+  {
+   "word": "friends",
+   "start_ms": 115200,
+   "end_ms": 115680
+  },
+  {
+   "word": "Can't",
+   "start_ms": 116220,
+   "end_ms": 116380
+  },
+  {
+   "word": "find",
+   "start_ms": 116460,
+   "end_ms": 116740
+  },
+  {
+   "word": "my",
+   "start_ms": 116800,
+   "end_ms": 116980
+  },
+  {
+   "word": "coat",
+   "start_ms": 117120,
+   "end_ms": 117480
+  },
+  {
+   "word": "Don't",
+   "start_ms": 118120,
+   "end_ms": 118360
+  },
+  {
+   "word": "really",
+   "start_ms": 118400,
+   "end_ms": 118920
+  },
+  {
+   "word": "care",
+   "start_ms": 119020,
+   "end_ms": 119360
+  },
+  {
+   "word": "Don't",
+   "start_ms": 119980,
+   "end_ms": 120220
+  },
+  {
+   "word": "wanna",
+   "start_ms": 120360,
+   "end_ms": 120820
+  },
+  {
+   "word": "go",
+   "start_ms": 120980,
+   "end_ms": 121160
+  },
+  {
+   "word": "{filtered",
+   "start_ms": 121160,
+   "end_ms": 121160
+  },
+  {
+   "word": "vocal,",
+   "start_ms": 121160,
+   "end_ms": 121160
+  },
+  {
+   "word": "tension,",
+   "start_ms": 121160,
+   "end_ms": 121160
+  },
+  {
+   "word": "drum",
+   "start_ms": 121160,
+   "end_ms": 121160
+  },
+  {
+   "word": "roll}",
+   "start_ms": 121160,
+   "end_ms": 121160
+  },
+  {
+   "word": "They",
+   "start_ms": 131660,
+   "end_ms": 131840
+  },
+  {
+   "word": "turned",
+   "start_ms": 131880,
+   "end_ms": 132120
+  },
+  {
+   "word": "the",
+   "start_ms": 132180,
+   "end_ms": 132280
+  },
+  {
+   "word": "lights",
+   "start_ms": 132360,
+   "end_ms": 132840
+  },
+  {
+   "word": "on",
+   "start_ms": 132960,
+   "end_ms": 133200
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 136700,
+   "end_ms": 137820
+  },
+  {
+   "word": "moved",
+   "start_ms": 137840,
+   "end_ms": 138060
+  },
+  {
+   "word": "They",
+   "start_ms": 139260,
+   "end_ms": 139420
+  },
+  {
+   "word": "turned",
+   "start_ms": 139500,
+   "end_ms": 139780
+  },
+  {
+   "word": "the",
+   "start_ms": 139800,
+   "end_ms": 139900
+  },
+  {
+   "word": "lights",
+   "start_ms": 139980,
+   "end_ms": 140460
+  },
+  {
+   "word": "on",
+   "start_ms": 140580,
+   "end_ms": 140820
+  },
+  {
+   "word": "Nobody",
+   "start_ms": 151880,
+   "end_ms": 152980
+  },
+  {
+   "word": "moved",
+   "start_ms": 153080,
+   "end_ms": 153300
+  },
+  {
+   "word": "{final",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "drop,",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "heaviest",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "bassline,",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "vocal",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "chops",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "'nobody",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "moved'}",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "{percussion",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "and",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "bassline",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "fade,",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "DJ-friendly",
+   "start_ms": 153300,
+   "end_ms": 153300
+  },
+  {
+   "word": "outro}",
+   "start_ms": 153300,
+   "end_ms": 153300
+  }
+ ],
+ "waveform_visual": null
+}

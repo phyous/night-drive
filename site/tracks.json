@@ -1,0 +1,57 @@
+[
+ {
+  "slug": "louder-than-the-music",
+  "title": "Louder Than the Music",
+  "desc": "128 BPM \u00b7 festival big-room \u00b7 female vocal",
+  "story": "Someone says it in the loudest room on earth. It only lands once the music stops.",
+  "style": "Comic book",
+  "blurb": "Spider-Verse halftone, ink lines, animated on twos",
+  "color": "#ff2e88",
+  "duration": 198,
+  "ready": true
+ },
+ {
+  "slug": "still-think-about-it",
+  "title": "Still Think About It",
+  "desc": "122 BPM \u00b7 melodic tropical house \u00b7 male vocal",
+  "story": "At nineteen she said \"pick a plane and we're on it.\" Years later he finally picks one.",
+  "style": "Stop-motion diorama",
+  "blurb": "Tilt-shift miniature, papercraft sets, toy plane on a rod",
+  "color": "#ffb347",
+  "duration": 194,
+  "ready": true
+ },
+ {
+  "slug": "last-time",
+  "title": "Last Time",
+  "desc": "150 BPM \u00b7 melodic future bass \u00b7 female vocal",
+  "story": "Nobody tells you it's the last time.",
+  "style": "Ghibli anime",
+  "blurb": "Hand-painted skies, cel shading, lanterns",
+  "color": "#8fd3ff",
+  "duration": 192,
+  "ready": true
+ },
+ {
+  "slug": "lights-on",
+  "title": "Lights On",
+  "desc": "126 BPM \u00b7 tech / bass house \u00b7 male & female vocals",
+  "story": "Closing time. The house lights come on. Nobody moves.",
+  "style": "Neon club",
+  "blurb": "Volumetric haze, lasers, the house lights freeze the room",
+  "color": "#39ffb0",
+  "duration": 188,
+  "ready": true
+ },
+ {
+  "slug": "ninety-nine-miles",
+  "title": "Ninety-Nine Miles",
+  "desc": "174 BPM \u00b7 drum & bass anthem \u00b7 female vocal",
+  "story": "She leaves a small town at midnight with a note on the fridge.",
+  "style": "Anamorphic cinema",
+  "blurb": "2.39:1, teal & orange, midnight to sunrise",
+  "color": "#ff6a3d",
+  "duration": 188,
+  "ready": true
+ }
+]

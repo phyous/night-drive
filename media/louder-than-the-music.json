@@ -1,0 +1,1091 @@
+{
+ "composition_plan": {
+  "chunks": [
+   {
+    "text": "[Intro]\n{huge reverb pads, filtered piano, crowd noise}\nLouder than the music",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "big room progressive house",
+     "festival anthem",
+     "128 bpm",
+     "A minor",
+     "powerful clear female pop vocal",
+     "euphoric",
+     "supersaw chords",
+     "crisp enunciated vocals",
+     "clean punchy mix",
+     "uncluttered arrangement",
+     "professional mastering",
+     "great production quality",
+     "memorable catchy topline",
+     "radio hit"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 1]\nYou leaned in close and said something\nThe bassline took the words\nI only caught the shape of it\nThe best I never heard",
+    "duration_ms": 26000,
+    "positive_styles": [
+     "driving four-on-the-floor",
+     "plucked synth arpeggio",
+     "intimate verse vocal",
+     "building energy"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Pre-Chorus]\nSo say it again, say it again\nI think I know, but I need to know\n{snare roll accelerating, riser}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "festival build-up",
+     "accelerating snare roll",
+     "rising tension",
+     "vocal climbing higher"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nLouder than the music\nSay it like you mean it\nLouder than the music\nI just need to hear it",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "anthemic chorus",
+     "soaring belted female vocal",
+     "huge supersaw chords",
+     "crowd singalong hook"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{massive festival drop, pitched vocal chop 'louder', supersaw lead, heavy sidechain}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "massive big room drop",
+     "punchy kick and clap",
+     "huge supersaw lead melody",
+     "pitched vocal chops",
+     "mainstage energy"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Verse 2]\nThe lights come up at half past three\nYour voice is almost gone\nOut on the curb you take my hand\nThe city's finally calm",
+    "duration_ms": 24000,
+    "positive_styles": [
+     "stripped back verse",
+     "soft pulsing bass",
+     "tender female vocal",
+     "plucky synths"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Pre-Chorus]\nAnd you say it soft, you say it slow\nBarely a whisper, but I know\n{snare roll, riser, silence before the drop}",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "festival build-up",
+     "snare roll",
+     "maximum tension"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Chorus]\nLouder than the music\nSay it like you mean it\nLouder than the music\nI just need to hear it",
+    "duration_ms": 16000,
+    "positive_styles": [
+     "final chorus",
+     "belted female vocal",
+     "huge supersaw chords",
+     "euphoric"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Drop]\n{final drop, biggest energy, vocal chop 'louder'}",
+    "duration_ms": 30000,
+    "positive_styles": [
+     "massive big room drop",
+     "huge supersaw lead",
+     "vocal chops",
+     "euphoric climax"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   },
+   {
+    "text": "[Outro]\nYou said it quiet\nAnd it was louder than the music",
+    "duration_ms": 14000,
+    "positive_styles": [
+     "emotional outro",
+     "solo piano",
+     "tender female vocal",
+     "fade out"
+    ],
+    "negative_styles": [
+     "lo-fi",
+     "muddy mix",
+     "cluttered arrangement",
+     "off-key vocals",
+     "mumbled lyrics",
+     "spoken word"
+    ],
+    "context_adherence": "high",
+    "conditioning_ref": null,
+    "condition_strength": null
+   }
+  ]
+ },
+ "song_metadata": {
+  "title": null,
+  "description": null,
+  "genres": [],
+  "languages": [],
+  "is_explicit": null
+ },
+ "words_timestamps": [
+  {
+   "word": "{huge",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "reverb",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "pads,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "filtered",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "piano,",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "crowd",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "noise}",
+   "start_ms": 0,
+   "end_ms": 0
+  },
+  {
+   "word": "Louder",
+   "start_ms": 0,
+   "end_ms": 2540
+  },
+  {
+   "word": "than",
+   "start_ms": 2600,
+   "end_ms": 3240
+  },
+  {
+   "word": "the",
+   "start_ms": 11520,
+   "end_ms": 11540
+  },
+  {
+   "word": "music",
+   "start_ms": 11740,
+   "end_ms": 11980
+  },
+  {
+   "word": "You",
+   "start_ms": 15700,
+   "end_ms": 15860
+  },
+  {
+   "word": "leaned",
+   "start_ms": 15920,
+   "end_ms": 16420
+  },
+  {
+   "word": "in",
+   "start_ms": 16540,
+   "end_ms": 16760
+  },
+  {
+   "word": "close",
+   "start_ms": 16840,
+   "end_ms": 17760
+  },
+  {
+   "word": "and",
+   "start_ms": 18040,
+   "end_ms": 18140
+  },
+  {
+   "word": "said",
+   "start_ms": 18260,
+   "end_ms": 18820
+  },
+  {
+   "word": "something",
+   "start_ms": 18960,
+   "end_ms": 19660
+  },
+  {
+   "word": "The",
+   "start_ms": 23180,
+   "end_ms": 23320
+  },
+  {
+   "word": "bassline",
+   "start_ms": 23460,
+   "end_ms": 24280
+  },
+  {
+   "word": "took",
+   "start_ms": 24400,
+   "end_ms": 25160
+  },
+  {
+   "word": "the",
+   "start_ms": 25740,
+   "end_ms": 25920
+  },
+  {
+   "word": "words",
+   "start_ms": 26040,
+   "end_ms": 27160
+  },
+  {
+   "word": "I",
+   "start_ms": 30780,
+   "end_ms": 30900
+  },
+  {
+   "word": "only",
+   "start_ms": 31040,
+   "end_ms": 31680
+  },
+  {
+   "word": "caught",
+   "start_ms": 31860,
+   "end_ms": 32320
+  },
+  {
+   "word": "the",
+   "start_ms": 33040,
+   "end_ms": 33140
+  },
+  {
+   "word": "shape",
+   "start_ms": 33220,
+   "end_ms": 33960
+  },
+  {
+   "word": "of",
+   "start_ms": 34060,
+   "end_ms": 34240
+  },
+  {
+   "word": "it",
+   "start_ms": 34320,
+   "end_ms": 34660
+  },
+  {
+   "word": "The",
+   "start_ms": 37940,
+   "end_ms": 38060
+  },
+  {
+   "word": "best",
+   "start_ms": 38220,
+   "end_ms": 38660
+  },
+  {
+   "word": "I",
+   "start_ms": 38740,
+   "end_ms": 38840
+  },
+  {
+   "word": "never",
+   "start_ms": 38920,
+   "end_ms": 39280
+  },
+  {
+   "word": "heard",
+   "start_ms": 39400,
+   "end_ms": 39820
+  },
+  {
+   "word": "So",
+   "start_ms": 44500,
+   "end_ms": 44820
+  },
+  {
+   "word": "say",
+   "start_ms": 44940,
+   "end_ms": 45220
+  },
+  {
+   "word": "it",
+   "start_ms": 45300,
+   "end_ms": 45480
+  },
+  {
+   "word": "again,",
+   "start_ms": 45540,
+   "end_ms": 46160
+  },
+  {
+   "word": "say",
+   "start_ms": 46800,
+   "end_ms": 47080
+  },
+  {
+   "word": "it",
+   "start_ms": 47180,
+   "end_ms": 47340
+  },
+  {
+   "word": "again",
+   "start_ms": 47420,
+   "end_ms": 48140
+  },
+  {
+   "word": "I",
+   "start_ms": 48540,
+   "end_ms": 48600
+  },
+  {
+   "word": "think",
+   "start_ms": 48740,
+   "end_ms": 49100
+  },
+  {
+   "word": "I",
+   "start_ms": 49280,
+   "end_ms": 49320
+  },
+  {
+   "word": "know,",
+   "start_ms": 49440,
+   "end_ms": 49900
+  },
+  {
+   "word": "but",
+   "start_ms": 50140,
+   "end_ms": 50380
+  },
+  {
+   "word": "I",
+   "start_ms": 50480,
+   "end_ms": 50560
+  },
+  {
+   "word": "need",
+   "start_ms": 50640,
+   "end_ms": 50900
+  },
+  {
+   "word": "to",
+   "start_ms": 50980,
+   "end_ms": 51180
+  },
+  {
+   "word": "know",
+   "start_ms": 51280,
+   "end_ms": 51660
+  },
+  {
+   "word": "{snare",
+   "start_ms": 51660,
+   "end_ms": 51660
+  },
+  {
+   "word": "roll",
+   "start_ms": 51660,
+   "end_ms": 51660
+  },
+  {
+   "word": "accelerating,",
+   "start_ms": 51660,
+   "end_ms": 51660
+  },
+  {
+   "word": "riser}",
+   "start_ms": 51660,
+   "end_ms": 51660
+  },
+  {
+   "word": "Louder",
+   "start_ms": 54340,
+   "end_ms": 55000
+  },
+  {
+   "word": "than",
+   "start_ms": 55080,
+   "end_ms": 55720
+  },
+  {
+   "word": "the",
+   "start_ms": 55800,
+   "end_ms": 55920
+  },
+  {
+   "word": "music",
+   "start_ms": 56000,
+   "end_ms": 56760
+  },
+  {
+   "word": "Say",
+   "start_ms": 58080,
+   "end_ms": 58560
+  },
+  {
+   "word": "it",
+   "start_ms": 58620,
+   "end_ms": 58720
+  },
+  {
+   "word": "like",
+   "start_ms": 58800,
+   "end_ms": 59500
+  },
+  {
+   "word": "you",
+   "start_ms": 59560,
+   "end_ms": 59680
+  },
+  {
+   "word": "mean",
+   "start_ms": 59760,
+   "end_ms": 60240
+  },
+  {
+   "word": "it",
+   "start_ms": 60340,
+   "end_ms": 60440
+  },
+  {
+   "word": "Louder",
+   "start_ms": 61860,
+   "end_ms": 62500
+  },
+  {
+   "word": "than",
+   "start_ms": 62600,
+   "end_ms": 63200
+  },
+  {
+   "word": "the",
+   "start_ms": 63300,
+   "end_ms": 63380
+  },
+  {
+   "word": "music",
+   "start_ms": 63500,
+   "end_ms": 64200
+  },
+  {
+   "word": "I",
+   "start_ms": 65700,
+   "end_ms": 66000
+  },
+  {
+   "word": "just",
+   "start_ms": 66080,
+   "end_ms": 66280
+  },
+  {
+   "word": "need",
+   "start_ms": 66340,
+   "end_ms": 66980
+  },
+  {
+   "word": "to",
+   "start_ms": 67040,
+   "end_ms": 67200
+  },
+  {
+   "word": "hear",
+   "start_ms": 67280,
+   "end_ms": 67720
+  },
+  {
+   "word": "it",
+   "start_ms": 67820,
+   "end_ms": 68160
+  },
+  {
+   "word": "{massive",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "festival",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "drop,",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "pitched",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "vocal",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "chop",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "'louder',",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "supersaw",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "lead,",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "heavy",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "sidechain}",
+   "start_ms": 68160,
+   "end_ms": 68160
+  },
+  {
+   "word": "The",
+   "start_ms": 105660,
+   "end_ms": 105820
+  },
+  {
+   "word": "lights",
+   "start_ms": 105920,
+   "end_ms": 106320
+  },
+  {
+   "word": "come",
+   "start_ms": 106400,
+   "end_ms": 106660
+  },
+  {
+   "word": "up",
+   "start_ms": 106820,
+   "end_ms": 107340
+  },
+  {
+   "word": "at",
+   "start_ms": 107400,
+   "end_ms": 107520
+  },
+  {
+   "word": "half",
+   "start_ms": 107600,
+   "end_ms": 107940
+  },
+  {
+   "word": "past",
+   "start_ms": 108060,
+   "end_ms": 108400
+  },
+  {
+   "word": "three",
+   "start_ms": 108480,
+   "end_ms": 108860
+  },
+  {
+   "word": "Your",
+   "start_ms": 110400,
+   "end_ms": 110520
+  },
+  {
+   "word": "voice",
+   "start_ms": 110600,
+   "end_ms": 111060
+  },
+  {
+   "word": "is",
+   "start_ms": 111140,
+   "end_ms": 111320
+  },
+  {
+   "word": "almost",
+   "start_ms": 111360,
+   "end_ms": 112160
+  },
+  {
+   "word": "gone",
+   "start_ms": 112260,
+   "end_ms": 112840
+  },
+  {
+   "word": "Out",
+   "start_ms": 113260,
+   "end_ms": 113460
+  },
+  {
+   "word": "on",
+   "start_ms": 113540,
+   "end_ms": 113860
+  },
+  {
+   "word": "the",
+   "start_ms": 113920,
+   "end_ms": 114060
+  },
+  {
+   "word": "curb",
+   "start_ms": 114120,
+   "end_ms": 114820
+  },
+  {
+   "word": "you",
+   "start_ms": 114880,
+   "end_ms": 114980
+  },
+  {
+   "word": "take",
+   "start_ms": 115080,
+   "end_ms": 115480
+  },
+  {
+   "word": "my",
+   "start_ms": 115560,
+   "end_ms": 115940
+  },
+  {
+   "word": "hand",
+   "start_ms": 116020,
+   "end_ms": 116460
+  },
+  {
+   "word": "The",
+   "start_ms": 117880,
+   "end_ms": 118000
+  },
+  {
+   "word": "city's",
+   "start_ms": 118080,
+   "end_ms": 118760
+  },
+  {
+   "word": "finally",
+   "start_ms": 118840,
+   "end_ms": 119500
+  },
+  {
+   "word": "calm",
+   "start_ms": 119740,
+   "end_ms": 120200
+  },
+  {
+   "word": "And",
+   "start_ms": 127260,
+   "end_ms": 127440
+  },
+  {
+   "word": "you",
+   "start_ms": 127480,
+   "end_ms": 127600
+  },
+  {
+   "word": "say",
+   "start_ms": 127700,
+   "end_ms": 127920
+  },
+  {
+   "word": "it",
+   "start_ms": 127980,
+   "end_ms": 128100
+  },
+  {
+   "word": "soft,",
+   "start_ms": 128180,
+   "end_ms": 128860
+  },
+  {
+   "word": "you",
+   "start_ms": 129120,
+   "end_ms": 129220
+  },
+  {
+   "word": "say",
+   "start_ms": 129300,
+   "end_ms": 129720
+  },
+  {
+   "word": "it",
+   "start_ms": 129820,
+   "end_ms": 129940
+  },
+  {
+   "word": "slow",
+   "start_ms": 130020,
+   "end_ms": 130500
+  },
+  {
+   "word": "Barely",
+   "start_ms": 131220,
+   "end_ms": 131660
+  },
+  {
+   "word": "a",
+   "start_ms": 131720,
+   "end_ms": 131840
+  },
+  {
+   "word": "whisper,",
+   "start_ms": 132000,
+   "end_ms": 132800
+  },
+  {
+   "word": "but",
+   "start_ms": 132900,
+   "end_ms": 133120
+  },
+  {
+   "word": "I",
+   "start_ms": 133220,
+   "end_ms": 133300
+  },
+  {
+   "word": "know",
+   "start_ms": 133380,
+   "end_ms": 133560
+  },
+  {
+   "word": "{snare",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "roll,",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "riser,",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "silence",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "before",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "the",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "drop}",
+   "start_ms": 133560,
+   "end_ms": 133560
+  },
+  {
+   "word": "Louder",
+   "start_ms": 140600,
+   "end_ms": 141040
+  },
+  {
+   "word": "than",
+   "start_ms": 141100,
+   "end_ms": 141300
+  },
+  {
+   "word": "the",
+   "start_ms": 141340,
+   "end_ms": 141460
+  },
+  {
+   "word": "music",
+   "start_ms": 141540,
+   "end_ms": 142440
+  },
+  {
+   "word": "Say",
+   "start_ms": 144320,
+   "end_ms": 144640
+  },
+  {
+   "word": "it",
+   "start_ms": 144680,
+   "end_ms": 144800
+  },
+  {
+   "word": "like",
+   "start_ms": 144820,
+   "end_ms": 145060
+  },
+  {
+   "word": "you",
+   "start_ms": 145100,
+   "end_ms": 145220
+  },
+  {
+   "word": "mean",
+   "start_ms": 145300,
+   "end_ms": 145800
+  },
+  {
+   "word": "it",
+   "start_ms": 145860,
+   "end_ms": 146160
+  },
+  {
+   "word": "Louder",
+   "start_ms": 148100,
+   "end_ms": 148540
+  },
+  {
+   "word": "than",
+   "start_ms": 148600,
+   "end_ms": 148780
+  },
+  {
+   "word": "the",
+   "start_ms": 148820,
+   "end_ms": 148960
+  },
+  {
+   "word": "music",
+   "start_ms": 149040,
+   "end_ms": 149980
+  },
+  {
+   "word": "I",
+   "start_ms": 151820,
+   "end_ms": 152040
+  },
+  {
+   "word": "just",
+   "start_ms": 152120,
+   "end_ms": 152280
+  },
+  {
+   "word": "need",
+   "start_ms": 152320,
+   "end_ms": 152540
+  },
+  {
+   "word": "to",
+   "start_ms": 152580,
+   "end_ms": 152700
+  },
+  {
+   "word": "hear",
+   "start_ms": 152800,
+   "end_ms": 153260
+  },
+  {
+   "word": "it",
+   "start_ms": 153340,
+   "end_ms": 153500
+  },
+  {
+   "word": "{final",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "drop,",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "biggest",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "energy,",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "vocal",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "chop",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "'louder'}",
+   "start_ms": 153500,
+   "end_ms": 153500
+  },
+  {
+   "word": "You",
+   "start_ms": 186780,
+   "end_ms": 186880
+  },
+  {
+   "word": "said",
+   "start_ms": 186920,
+   "end_ms": 187260
+  },
+  {
+   "word": "it",
+   "start_ms": 187300,
+   "end_ms": 187400
+  },
+  {
+   "word": "quiet",
+   "start_ms": 187460,
+   "end_ms": 188180
+  },
+  {
+   "word": "And",
+   "start_ms": 188660,
+   "end_ms": 188900
+  },
+  {
+   "word": "it",
+   "start_ms": 188940,
+   "end_ms": 189060
+  },
+  {
+   "word": "was",
+   "start_ms": 189140,
+   "end_ms": 189320
+  },
+  {
+   "word": "louder",
+   "start_ms": 189380,
+   "end_ms": 190020
+  },
+  {
+   "word": "than",
+   "start_ms": 190100,
+   "end_ms": 190460
+  },
+  {
+   "word": "the",
+   "start_ms": 190560,
+   "end_ms": 190920
+  },
+  {
+   "word": "music",
+   "start_ms": 191020,
+   "end_ms": 192360
+  }
+ ],
+ "waveform_visual": null
+}
